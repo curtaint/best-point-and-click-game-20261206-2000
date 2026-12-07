@@ -1,3 +1,10 @@
+// The Lantern Keeper of Tidehollow — entrypoint.
+// This script is the handoff between the finished game and the make.fun judge:
+// it copies game/ and screenshots/ into the output directory and writes
+// dossier.json, the summary the judge reads. The game itself lives in game/
+// as plain static files — index.html and its ES modules, no build step and
+// no network — so a desktop browser loads it offline and the opening scene
+// is ready the moment the page opens.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
